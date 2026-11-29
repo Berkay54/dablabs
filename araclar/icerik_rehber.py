@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'limit-araclari',
+        'baslik': "Claude Code limitin bitmesin: 4 araç",
+        'ozet': "Caveman, RTK ve Context-mode ile Claude Code'un daha az okumasını ve daha az yazmasını sağla, /context ve /compact ile sohbetini yönet. "
+                "Kolay ve elle kurulum komutları, her aracın ne kadar tasarruf ettiği içinde.",
+        'etiketler': ['Claude Code', 'Token', 'Açık Kaynak'],
+        'tarih': '2026-11-29',
+    },
+    {
         'slug': 'insan-gibi-yaz',
         'baslik': "Claude'a insan gibi yazdır",
         'ozet': "Vikipedi'nin yapay zekâ yazısı listesiyle Claude'un seni ele veren kalıplarını yasakla ve bu kuralı kalıcı bir skill'e çevir. "
