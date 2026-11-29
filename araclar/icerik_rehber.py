@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'insan-gibi-yaz',
+        'baslik': "Claude'a insan gibi yazdır",
+        'ozet': "Vikipedi'nin yapay zekâ yazısı listesiyle Claude'un seni ele veren kalıplarını yasakla ve bu kuralı kalıcı bir skill'e çevir. "
+                "Adım adım komutlar, Claude.ai ve Claude Code kurulumu ile hazır Humanizer skill'i içinde.",
+        'etiketler': ['Claude', 'Yazı', 'Skill'],
+        'tarih': '2026-11-29',
+    },
+    {
         'slug': 'graphify',
         'baslik': "Graphify: Claude limitin bitmesin",
         'ozet': "Projendeki kodları bir grafiğe çevirip Claude Code'un her mesajda bütün dosyaları baştan okumasını önleyen ücretsiz eklentiyi kur. "
