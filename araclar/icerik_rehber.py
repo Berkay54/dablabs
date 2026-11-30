@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'free-claude-code',
+        'baslik': "Free Claude Code: Claude Code'u para vermeden kullan",
+        'ozet': "Claude Code'u DeepSeek, Kimi ve NVIDIA'nın ücretsiz modelleriyle çalıştıran açık kaynak aracı kur. "
+                "Tek komutla kurulum, ücretsiz NVIDIA anahtarı, modellerin Claude'a göre başarısı, limitler ve gizlilik uyarıları içinde.",
+        'etiketler': ['Claude Code', 'Ücretsiz', 'Açık Kaynak'],
+        'tarih': '2026-12-01',
+    },
+    {
         'slug': 'limit-araclari',
         'baslik': "Claude Code limitin bitmesin: 4 araç",
         'ozet': "Caveman, RTK ve Context-mode ile Claude Code'un daha az okumasını ve daha az yazmasını sağla, /context ve /compact ile sohbetini yönet. "
