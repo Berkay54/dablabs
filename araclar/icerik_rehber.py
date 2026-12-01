@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-alt-ajanlar',
+        'baslik': "Claude alt ajanları: 5 kişilik ekip kur",
+        'ozet': "Claude Code'da araştırmacı, yazar, tasarımcı, programcı ve editör ajanlarını kur; ana Claude müdür olsun, "
+                "işi bölüp doğru ajana versin. Tek komutla 5 ajan kurulumu, örnek ajan dosyası ve kullanım örnekleri içinde.",
+        'etiketler': ['Claude Code', 'Alt Ajan', 'Ücretsiz'],
+        'tarih': '2026-12-01',
+    },
+    {
         'slug': 'free-claude-code',
         'baslik': "Free Claude Code: Claude Code'u para vermeden kullan",
         'ozet': "Claude Code'u DeepSeek, Kimi ve NVIDIA'nın ücretsiz modelleriyle çalıştıran açık kaynak aracı kur. "
