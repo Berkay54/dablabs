@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'konusan-ai-video',
+        'baslik': "Konuşan yapay zekâ videoları nasıl yapılıyor?",
+        'ozet': "Her yerde gördüğün konuşan böcek ve hayvan videolarını Nano Banana, Google Flow ve Claude ile yap. "
+                "Sinek röportajı videomuzda kullandığımız bütün promptlar, ipuçları ve ücret bilgisi içinde.",
+        'etiketler': ['Video', 'Google Flow', 'Nano Banana'],
+        'tarih': '2026-12-01',
+    },
+    {
         'slug': 'claude-alt-ajanlar',
         'baslik': "Claude alt ajanları: 5 kişilik ekip kur",
         'ozet': "Claude Code'da araştırmacı, yazar, tasarımcı, programcı ve editör ajanlarını kur; ana Claude müdür olsun, "
