@@ -115,6 +115,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dablabs.net/rehber/chatgpt-hediye/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://dablabs.net/rehber/konusan-ai-video/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>

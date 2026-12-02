@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'chatgpt-hediye',
+        'baslik': "ChatGPT'ye kendine sürpriz hediye seçtir",
+        'ozet': "İki promptla ChatGPT'ye seni tanıdığı kadarıyla hediye seçtir, sonra nereden alacağını buldur. "
+                "Promptların tamamı, hafıza ayarı ve başkasına hediye promptu içinde.",
+        'etiketler': ['ChatGPT', 'Prompt', 'Hediye'],
+        'tarih': '2026-12-02',
+    },
+    {
         'slug': 'konusan-ai-video',
         'baslik': "Konuşan yapay zekâ videoları nasıl yapılıyor?",
         'ozet': "Her yerde gördüğün konuşan böcek ve hayvan videolarını Nano Banana, Google Flow ve Claude ile yap. "
