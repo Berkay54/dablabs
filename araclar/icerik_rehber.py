@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'ogrenci-ai-plus',
+        'baslik': "Üniversiteliye 1 yıl ücretsiz Google AI Plus",
+        'ozet': "Üniversite öğrencileri Google AI Plus'ı 1 yıl ücretsiz alabiliyor, son gün 31 Aralık 2026. "
+                "Adım adım başvuru, iptal uyarısı ve ders için hazır promptlar içinde.",
+        'etiketler': ['Gemini', 'Öğrenci', 'Ücretsiz'],
+        'tarih': '2026-12-04',
+    },
+    {
         'slug': 'chatgpt-hediye',
         'baslik': "ChatGPT'ye kendine sürpriz hediye seçtir",
         'ozet': "İki promptla ChatGPT'ye seni tanıdığı kadarıyla hediye seçtir, sonra nereden alacağını buldur. "
