@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-video-repolari',
+        'baslik': "Claude'u film stüdyosuna çeviren 5 ücretsiz repo",
+        'ozet': "video-use, HyperFrames, OpenMontage, video-shotcraft ve lemo-opuscar: ham çekimden tanıtım filmine. "
+                "Her repo için ne yaptığı, gereksinimler, kurulum komutları ve hazır promptlar içinde.",
+        'etiketler': ['Claude Code', 'Video', 'Açık Kaynak'],
+        'tarih': '2026-12-05',
+    },
+    {
         'slug': 'ogrenci-ai-plus',
         'baslik': "Üniversiteliye 1 yıl ücretsiz Google AI Plus",
         'ozet': "Üniversite öğrencileri Google AI Plus'ı 1 yıl ücretsiz alabiliyor, son gün 31 Aralık 2026. "
