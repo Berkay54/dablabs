@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-5-arac',
+        'baslik': "Claude'a bu 5 aracı bağla",
+        'ozet': "Claude'u sohbetten çıkarıp iş yaptıran 5 açık kaynak araç: HyperFrames, Chrome DevTools MCP, Playwright MCP, Blender MCP ve Firecrawl MCP. "
+                "Her biri ne yapıyor, neye ihtiyaç duyuyor, tek satırlık kurulum komutları ve ilk promptlar içinde.",
+        'etiketler': ['Claude Code', 'MCP', 'Açık Kaynak'],
+        'tarih': '2026-12-06',
+    },
+    {
         'slug': 'trade-zaman-makinesi',
         'baslik': "İşlemi para koymadan 10.000 kez test et",
         'ozet': "Claude için 11 ücretsiz day-trading skill'i: grafik tarama, haber, giriş-çıkış planı ve 10.000 simülasyonluk Zaman Makinesi. "
