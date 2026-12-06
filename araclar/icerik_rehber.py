@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'trade-zaman-makinesi',
+        'baslik': "İşlemi para koymadan 10.000 kez test et",
+        'ozet': "Claude için 11 ücretsiz day-trading skill'i: grafik tarama, haber, giriş-çıkış planı ve 10.000 simülasyonluk Zaman Makinesi. "
+                "Kurulum, Tesla örneği, hazır promptlar ve risk uyarıları içinde. Yatırım tavsiyesi değildir.",
+        'etiketler': ['Claude Code', 'Borsa', 'Açık Kaynak'],
+        'tarih': '2026-12-06',
+    },
+    {
         'slug': 'claude-video-repolari',
         'baslik': "Claude'u film stüdyosuna çeviren 5 ücretsiz repo",
         'ozet': "video-use, HyperFrames, OpenMontage, video-shotcraft ve lemo-opuscar: ham çekimden tanıtım filmine. "
