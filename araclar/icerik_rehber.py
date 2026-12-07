@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'tanrinin-gozu',
+        'baslik': "Tanrı'nın Gözü kurulum rehberi",
+        'ozet': "Filmlerdeki gibi dünyayı canlı izleyen ücretsiz, açık kaynak araç: uçuşlar, kokpit görünümü, uydular, depremler, herkese açık kameralar ve dünya radyoları. "
+                "Tek tıkla ve terminalden kurulum adımları, ilk 5 dakikada denenecekler ve dikkat edilmesi gerekenler içinde.",
+        'etiketler': ['Açık Kaynak', 'Harita', 'Ücretsiz'],
+        'tarih': '2026-12-07',
+    },
+    {
         'slug': 'claude-5-arac',
         'baslik': "Claude'a bu 5 aracı bağla",
         'ozet': "Claude'u sohbetten çıkarıp iş yaptıran 5 açık kaynak araç: HyperFrames, Chrome DevTools MCP, Playwright MCP, Blender MCP ve Firecrawl MCP. "
