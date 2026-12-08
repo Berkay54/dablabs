@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'happywan',
+        'baslik': "HappyWan ile sesli video üret",
+        'ozet': "Alibaba'nın yeni video modeli HappyWan'ı ücretsiz hakla nasıl denediğimiz: ayarlar, videodaki çay bahçesi promptu ve Türkçe, şiveli konuşma için ipuçları. "
+                "Fiyatlar, ücretsiz deneme sınırları ve dikkat edilmesi gerekenler içinde.",
+        'etiketler': ['Video', 'Ücretsiz', 'Prompt'],
+        'tarih': '2026-12-08',
+    },
+    {
         'slug': 'tanrinin-gozu',
         'baslik': "Tanrı'nın Gözü kurulum rehberi",
         'ozet': "Filmlerdeki gibi dünyayı canlı izleyen ücretsiz, açık kaynak araç: uçuşlar, kokpit görünümü, uydular, depremler, herkese açık kameralar ve dünya radyoları. "
