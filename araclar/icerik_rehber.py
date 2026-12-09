@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'ruflo',
+        'baslik': "Claude Code'a yapay zekâ ekibi kur: Ruflo",
+        'ozet': "Ruflo (eski adı Claude Flow) Claude Code'a aynı anda çalışan, ortak hafızayı paylaşan bir ajan ekibi ekliyor. Tek komutla ya da eklenti olarak kurulum adımları. "
+                "Gereksinimler, kullanım ipuçları ve dikkat edilmesi gerekenler içinde.",
+        'etiketler': ['Claude Code', 'Ücretsiz', 'Açık kaynak'],
+        'tarih': '2026-12-09',
+    },
+    {
         'slug': 'video-editor-skill',
         'baslik': "Claude'u video editörüne çeviren 3 skill",
         'ozet': "FFmpeg Skill, Claude Shorts ve Ghost Editor: sessiz yerleri kesme, altyazı, dikey format, uzun videodan kısa klip ve ham çekimden hazır reel. "
