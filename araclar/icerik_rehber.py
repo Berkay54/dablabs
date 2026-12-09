@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'ecc',
+        'baslik': "Claude Code'u tam güçle kullan: ECC",
+        'ozet': "GitHub'da 320 bin yıldızlı ECC, Claude Code'a plan, test, kod inceleme, oturum hafızası ve güvenlik kalkanı ekliyor. Kurulum sihirbazı ve eklenti yolu adım adım. "
+                "Gereksinimler, kullanılacak komutlar ve kaldırma adımları içinde.",
+        'etiketler': ['Claude Code', 'Ücretsiz', 'Açık kaynak'],
+        'tarih': '2026-12-09',
+    },
+    {
         'slug': 'ruflo',
         'baslik': "Claude Code'a yapay zekâ ekibi kur: Ruflo",
         'ozet': "Ruflo (eski adı Claude Flow) Claude Code'a aynı anda çalışan, ortak hafızayı paylaşan bir ajan ekibi ekliyor. Tek komutla ya da eklenti olarak kurulum adımları. "
