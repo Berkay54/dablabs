@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'video-editor-skill',
+        'baslik': "Claude'u video editörüne çeviren 3 skill",
+        'ozet': "FFmpeg Skill, Claude Shorts ve Ghost Editor: sessiz yerleri kesme, altyazı, dikey format, uzun videodan kısa klip ve ham çekimden hazır reel. "
+                "Üçünün kurulum komutları, hangi bilgisayarda çalıştıkları ve Claude Code'a yazılacak hazır Türkçe komutlar içinde.",
+        'etiketler': ['Claude Code', 'Video', 'Açık Kaynak'],
+        'tarih': '2026-12-09',
+    },
+    {
         'slug': 'happywan',
         'baslik': "HappyWan ile sesli video üret",
         'ozet': "Alibaba'nın yeni video modeli HappyWan'ı ücretsiz hakla nasıl denediğimiz: ayarlar, videodaki çay bahçesi promptu ve Türkçe, şiveli konuşma için ipuçları. "
