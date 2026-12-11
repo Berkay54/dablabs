@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-duet',
+        'baslik': "Sen uyurken çalışan asistan: Claude Duet",
+        'ozet': "Claude Duet Türkiye'de açıldı: mail ve takvimine kendisi bakıyor, sabah özet hazırlıyor, acil mesajı yakalıyor, cevapları taslak yazıyor. 3 adımda kurulum ve 500 dolarlık haftalık kredi kontrolü. "
+                "Onay kuralları, limitler ve Team ayarı da içinde.",
+        'etiketler': ['Claude', 'Asistan', 'Ek ücret yok'],
+        'tarih': '2026-12-11',
+    },
+    {
         'slug': 'ecc',
         'baslik': "Claude Code'u tam güçle kullan: ECC",
         'ozet': "GitHub'da 320 bin yıldızlı ECC, Claude Code'a plan, test, kod inceleme, oturum hafızası ve güvenlik kalkanı ekliyor. Kurulum sihirbazı ve eklenti yolu adım adım. "
