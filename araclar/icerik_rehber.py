@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-musteri-bulma',
+        'baslik': "Claude ile müşteri bul: sitesi eski olana yenisiyle git",
+        'ozet': "Claude haritada işletmeleri tek tek geziyor, sitesi olmayan ve eski kalanları liste yapıyor, seçtiğin için yeni site hazırlıyor. İşletme bulma, site kontrolü, site yapma ve teklif için 4 hazır komut. "
+                "Örnek site, yayına alma ve dikkat edilecekler de içinde.",
+        'etiketler': ['Claude', 'Müşteri bulma', 'Web sitesi'],
+        'tarih': '2026-12-12',
+    },
+    {
         'slug': 'claude-duet',
         'baslik': "Sen uyurken çalışan asistan: Claude Duet",
         'ozet': "Claude Duet Türkiye'de açıldı: mail ve takvimine kendisi bakıyor, sabah özet hazırlıyor, acil mesajı yakalıyor, cevapları taslak yazıyor. 3 adımda kurulum ve 500 dolarlık haftalık kredi kontrolü. "
