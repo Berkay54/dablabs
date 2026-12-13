@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'ponytail-claude',
+        'baslik': "Ponytail: Claude'a tembelliği öğret, aynı işi az kodla yapsın",
+        'ozet': "Ücretsiz Ponytail eklentisi Claude Code'a işi çözen en küçük değişikliği yaptırıyor. İki satırda kurulum, seviye ayarları, hazır deneme komutu. "
+                "Eklentili ve eklentisiz denememizin gerçek sonuçları da içinde.",
+        'etiketler': ['Claude', 'Ponytail', 'Claude Code eklentisi'],
+        'tarih': '2026-12-13',
+    },
+    {
         'slug': 'craft-anything-claude',
         'baslik': "Craft Anything: beğendiğin siteyi göster ya da oyunu anlat, Claude yapsın",
         'ozet': "Ücretsiz Craft Anything programı Claude Code ile çalışıyor: siteyi inceliyor, sana kendi sürümünü kuruyor, sonucu aslıyla karşılaştırıyor. Kurulum, site ve oyun için hazır komutlar, doğru model ayarı. "
