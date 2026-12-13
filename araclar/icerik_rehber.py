@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'craft-anything-claude',
+        'baslik': "Craft Anything: beğendiğin siteyi göster ya da oyunu anlat, Claude yapsın",
+        'ozet': "Ücretsiz Craft Anything programı Claude Code ile çalışıyor: siteyi inceliyor, sana kendi sürümünü kuruyor, sonucu aslıyla karşılaştırıyor. Kurulum, site ve oyun için hazır komutlar, doğru model ayarı. "
+                "Kendi denememiz ve sık takılınan yerler de içinde.",
+        'etiketler': ['Claude', 'Craft Anything', 'Oyun yapma'],
+        'tarih': '2026-12-13',
+    },
+    {
         'slug': 'claude-musteri-bulma',
         'baslik': "Claude ile müşteri bul: sitesi eski olana yenisiyle git",
         'ozet': "Claude haritada işletmeleri tek tek geziyor, sitesi olmayan ve eski kalanları liste yapıyor, seçtiğin için yeni site hazırlıyor. İşletme bulma, site kontrolü, site yapma ve teklif için 4 hazır komut. "
