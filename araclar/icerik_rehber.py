@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'money-printer-turbo',
+        'baslik': "MoneyPrinterTurbo: konuyu yaz, videoyu hazır al",
+        'ozet': "Ücretsiz MoneyPrinterTurbo metni yazıyor, hazır görüntüleri buluyor, Türkçe seslendirip altyazı ve müzik ekliyor. Adım adım kurulum, "
+                "Claude aboneliğiyle kullanma ve ücretsiz görüntü anahtarı alma yolu.",
+        'etiketler': ['Video', 'MoneyPrinterTurbo', 'Claude'],
+        'tarih': '2026-12-14',
+    },
+    {
         'slug': 'ponytail-claude',
         'baslik': "Ponytail: Claude'a tembelliği öğret, aynı işi az kodla yapsın",
         'ozet': "Ücretsiz Ponytail eklentisi Claude Code'a işi çözen en küçük değişikliği yaptırıyor. İki satırda kurulum, seviye ayarları, hazır deneme komutu. "
