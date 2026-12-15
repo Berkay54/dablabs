@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-5-video-araci',
+        'baslik': "Video yapanlar için 5 ücretsiz Claude aracı",
+        'ozet': "Tek fotoğraftan animasyon, 39 çizim tarzı, canlanan karakterler, 3D sahneler ve konudan belgesel. "
+                "Beş ücretsiz Claude Code aracının adım adım kurulumu ve kopyala-yapıştır örnek istekler.",
+        'etiketler': ['Video', 'Claude Code', 'Animasyon'],
+        'tarih': '2026-12-15',
+    },
+    {
         'slug': 'kagittan-ev',
         'baslik': "Kağıttaki planı 3D eve çevir",
         'ozet': "Elle çizdiğin kat planının fotoğrafını Claude'a verip içinde gezebildiğin eşyalı bir 3D ev yaptırma. "

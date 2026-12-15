@@ -115,6 +115,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://dablabs.net/rehber/claude-5-video-araci/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://dablabs.net/rehber/kagittan-ev/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
