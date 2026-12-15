@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'kagittan-ev',
+        'baslik': "Kağıttaki planı 3D eve çevir",
+        'ozet': "Elle çizdiğin kat planının fotoğrafını Claude'a verip içinde gezebildiğin eşyalı bir 3D ev yaptırma. "
+                "Çizim ipuçları, kopyalanacak komutlar, düzeltme örnekleri ve SketchUp bağlantısının adımları içinde.",
+        'etiketler': ['Claude', '3D', 'SketchUp'],
+        'tarih': '2026-12-15',
+    },
+    {
         'slug': 'money-printer-turbo',
         'baslik': "MoneyPrinterTurbo: konuyu yaz, videoyu hazır al",
         'ozet': "Ücretsiz MoneyPrinterTurbo metni yazıyor, hazır görüntüleri buluyor, Türkçe seslendirip altyazı ve müzik ekliyor. Adım adım kurulum, "
