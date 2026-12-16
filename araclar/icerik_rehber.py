@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-satis-yetenekleri',
+        'baslik': "Satış yapanlar için 5 ücretsiz Claude yeteneği",
+        'ozet': "Müşteri yorumlarını okuyan, rakibini araştıran, satış ve reklam yazısı yazan, siteni kontrol eden "
+                "5 ücretsiz Claude yeteneği. Tek komutla kurulum ve kopyala-yapıştır örnek istekler.",
+        'etiketler': ['Satış', 'Pazarlama', 'Claude Code'],
+        'tarih': '2026-12-16',
+    },
+    {
         'slug': 'claude-5-video-araci',
         'baslik': "Video yapanlar için 5 ücretsiz Claude aracı",
         'ozet': "Tek fotoğraftan animasyon, 39 çizim tarzı, canlanan karakterler, 3D sahneler ve konudan belgesel. "
