@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'openjarvis-kurulum',
+        'baslik': "Kendi Jarvis'ini kur: OpenJarvis Türkçe kurulum",
+        'ozet': "Gününü sesli anlatan, önemli mailleri bulan, internette araştıran ücretsiz yardımcı. "
+                "Kendi bilgisayarında çalışıyor; Claude Code ile kurulum ve hazır Türkçe ayar dosyası.",
+        'etiketler': ['Asistan', 'OpenJarvis', 'Claude Code'],
+        'tarih': '2026-12-17',
+    },
+    {
         'slug': 'claude-satis-yetenekleri',
         'baslik': "Satış yapanlar için 5 ücretsiz Claude yeteneği",
         'ozet': "Müşteri yorumlarını okuyan, rakibini araştıran, satış ve reklam yazısı yazan, siteni kontrol eden "
