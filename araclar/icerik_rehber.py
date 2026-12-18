@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'matt-pocock-skills',
+        'baslik': "Claude'a önce soru sordur: Matt Pocock yetenekleri",
+        'ozet': "352 bin yıldızlı ücretsiz paket: Claude işe başlamadan önce soru soruyor, ders veriyor, "
+                "basit anlatıyor, uzun sohbeti özetliyor. Tek komutla kurulum ve hazır istekler.",
+        'etiketler': ['Claude Code', 'Yetenek', 'GitHub'],
+        'tarih': '2026-12-18',
+    },
+    {
         'slug': 'openjarvis-kurulum',
         'baslik': "Kendi Jarvis'ini kur: OpenJarvis Türkçe kurulum",
         'ozet': "Gününü sesli anlatan, önemli mailleri bulan, internette araştıran ücretsiz yardımcı. "
