@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-5-ucretsiz-yetenek',
+        'baslik': "Claude'a logonu çizdir: 5 ücretsiz yetenek",
+        'ozet': "Komut yazan, kitabını okuyan, planını şemaya çeviren, yükselen konuları bulan "
+                "ve logonu çizen beş ücretsiz Claude yeteneği. Kurulum komutları ve hazır istekler.",
+        'etiketler': ['Claude Code', 'Yetenek', 'Logo'],
+        'tarih': '2026-12-19',
+    },
+    {
         'slug': 'matt-pocock-skills',
         'baslik': "Claude'a önce soru sordur: Matt Pocock yetenekleri",
         'ozet': "352 bin yıldızlı ücretsiz paket: Claude işe başlamadan önce soru soruyor, ders veriyor, "
