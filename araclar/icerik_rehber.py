@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-animasyon',
+        'baslik': "Claude'a animasyon yaptır: 2 ücretsiz araç",
+        'ozet': "YouTube'daki ünlü kanalların tarzında anlatım videosu ve ürünün için reklam. "
+                "Explainer Video ve Bang Motion kurulumu, Türkçe seslendirme ve hazır istekler.",
+        'etiketler': ['Claude Code', 'Animasyon', 'Video'],
+        'tarih': '2026-12-21',
+    },
+    {
         'slug': 'claude-5-ucretsiz-yetenek',
         'baslik': "Claude'a logonu çizdir: 5 ücretsiz yetenek",
         'ozet': "Komut yazan, kitabını okuyan, planını şemaya çeviren, yükselen konuları bulan "
