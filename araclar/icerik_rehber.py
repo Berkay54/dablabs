@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-kayit-dosyasi',
+        'baslik': "Claude kaldığı yerden devam etsin: kayit.md",
+        'ozet': "Sohbet uzayınca Claude eski fikirleri geri getiriyorsa bu dosyayı ekle. "
+                "Hazır kayit.md, dosyayı yazdıran ve yeni sohbette okutan iki komut.",
+        'etiketler': ['Claude Code', 'İpucu', 'Verimlilik'],
+        'tarih': '2026-12-21',
+    },
+    {
         'slug': 'claude-animasyon',
         'baslik': "Claude'a animasyon yaptır: 2 ücretsiz araç",
         'ozet': "YouTube'daki ünlü kanalların tarzında anlatım videosu ve ürünün için reklam. "
