@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-yonetmen-dosyasi',
+        'baslik': "Claude animasyonu film gibi dursun: yönetmen dosyası",
+        'ozet': "Hareket, ışık, kamera ve ses için 4 kural. "
+                "Ücretsiz yonetmen dosyası, tek adımda kurulum ve hazır istekler.",
+        'etiketler': ['Claude Code', 'Animasyon', 'Skill'],
+        'tarih': '2026-12-22',
+    },
+    {
         'slug': 'claude-kayit-dosyasi',
         'baslik': "Claude kaldığı yerden devam etsin: kayit.md",
         'ozet': "Sohbet uzayınca Claude eski fikirleri geri getiriyorsa bu dosyayı ekle. "
