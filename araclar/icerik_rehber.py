@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-karpathy-dosyasi',
+        'baslik': "Claude söz dinlesin: 242 bin yıldızlı Karpathy dosyası",
+        'ozet': "Önce sor, basit tut, sadece isteneni değiştir, test etmeden bitti deme. "
+                "Ücretsiz dosya, iki kurulum yolu ve deneme istekleri.",
+        'etiketler': ['Claude Code', 'CLAUDE.md', 'Ücretsiz'],
+        'tarih': '2026-12-23',
+    },
+    {
         'slug': 'claude-yonetmen-dosyasi',
         'baslik': "Claude animasyonu film gibi dursun: yönetmen dosyası",
         'ozet': "Hareket, ışık, kamera ve ses için 4 kural. "
