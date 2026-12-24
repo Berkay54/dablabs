@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-3d-model-sculta',
+        'baslik': "Claude ile çizim bilmeden 3D model: Sculta",
+        'ozet': "Yazıyla tarif et, 4 açıdan gör, 3D yazıcıya hazır dosyayı al. "
+                "Tek satır kurulum, hazır istekler ve yazıcın yoksa ne yapacağın.",
+        'etiketler': ['Claude Code', '3D', 'Ücretsiz'],
+        'tarih': '2026-12-24',
+    },
+    {
         'slug': 'claude-karpathy-dosyasi',
         'baslik': "Claude söz dinlesin: 242 bin yıldızlı Karpathy dosyası",
         'ozet': "Önce sor, basit tut, sadece isteneni değiştir, test etmeden bitti deme. "
