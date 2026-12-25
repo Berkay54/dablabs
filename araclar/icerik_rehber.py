@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-5-ucretsiz-skill',
+        'baslik': "Claude'a kurman gereken 5 ücretsiz skill",
+        'ozet': "Visualize, Animated Shorts, Scrolltide, Antialgorithm, Sprite Stacking. "
+                "Her birinin kurulum komutu ve ilk denemede ne yazacağın.",
+        'etiketler': ['Claude Code', 'Skill', 'Ücretsiz'],
+        'tarih': '2026-12-25',
+    },
+    {
         'slug': 'claude-3d-model-sculta',
         'baslik': "Claude ile çizim bilmeden 3D model: Sculta",
         'ozet': "Yazıyla tarif et, 4 açıdan gör, 3D yazıcıya hazır dosyayı al. "
