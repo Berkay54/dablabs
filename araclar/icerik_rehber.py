@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'antigravity-reels-kurgu',
+        'baslik': "Antigravity ile reels kurgusu: 4 adım",
+        'ozet': "Google'ın ücretsiz yapay zekâ editörü Antigravity'ye ham videolarını ve beğendiğin bir reels'i ver; "
+                "HyperFrames, FFmpeg, Whisper ve edge-tts ile senin için dikey reels kursun.",
+        'etiketler': ['Antigravity', 'Reels', 'Ücretsiz'],
+        'tarih': '2026-12-27',
+    },
+    {
         'slug': 'claude-5-ucretsiz-skill',
         'baslik': "Claude'a kurman gereken 5 ücretsiz skill",
         'ozet': "Visualize, Animated Shorts, Scrolltide, Antialgorithm, Sprite Stacking. "
