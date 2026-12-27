@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-wifi-hiz',
+        'baslik': "Yavaş internetin sebebini Claude'a buldur: 4 adım",
+        'ozet': "Modemi kapatıp açma; Claude'u Chrome'a bağla, hızını ölçsün, modem sayfanı açsın, "
+                "kanal, bant ve bağlı cihazlardaki sebebi düz Türkçeyle anlatsın ve değiştirmeden önce sorsun.",
+        'etiketler': ['Claude', 'Wi-Fi', 'Ücretsiz'],
+        'tarih': '2026-12-27',
+    },
+    {
         'slug': 'antigravity-reels-kurgu',
         'baslik': "Antigravity ile reels kurgusu: 4 adım",
         'ozet': "Google'ın ücretsiz yapay zekâ editörü Antigravity'ye ham videolarını ve beğendiğin bir reels'i ver; "
