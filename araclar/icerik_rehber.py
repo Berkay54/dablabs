@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-taksi-10-komut',
+        'baslik': "Kutudan film gibi sahneye: Claude'a 10 terim",
+        'ozet': "\"Daha güzel yap\" yerine grafik terimini yaz. 3D model, PBR, reflection, volumetric fog "
+                "ve Blender dahil 10 hazır komutla kutu bir taksiyi adım adım gerçekçi bir gece sahnesine çevir.",
+        'etiketler': ['Claude', 'Blender', '3D'],
+        'tarih': '2026-12-27',
+    },
+    {
         'slug': 'claude-wifi-hiz',
         'baslik': "Yavaş internetin sebebini Claude'a buldur: 4 adım",
         'ozet': "Modemi kapatıp açma; Claude'u Chrome'a bağla, hızını ölçsün, modem sayfanı açsın, "
