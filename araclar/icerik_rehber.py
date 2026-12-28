@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-yat-10-komut',
+        'baslik': "Kutudan lüks yata: Claude'a 10 terim",
+        'ozet': "3D bilmeden Boğaz'da lüks yat sahnesi kur. Her terimin ne demek olduğu, kopyalayıp yapıştıracağın ayrıntılı komut "
+                "ve sonuç kötü çıkarsa ne yazacağın bu rehberde. PBR, reflection, volumetric fog ve ray tracing dahil 10 adım.",
+        'etiketler': ['Claude', 'Blender', '3D'],
+        'tarih': '2026-12-29',
+    },
+    {
         'slug': 'claude-taksi-10-komut',
         'baslik': "Kutudan film gibi sahneye: Claude'a 10 terim",
         'ozet': "\"Daha güzel yap\" yerine grafik terimini yaz. 3D model, PBR, reflection, volumetric fog "
