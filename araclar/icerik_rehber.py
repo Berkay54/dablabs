@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-tramvay-10-komut',
+        'baslik': "Kutudan tramvaya: Claude'a 10 terim",
+        'ozet': "3D bilmeden karlı İstiklal'de kırmızı tramvay sahnesi kur. Her terimin ne demek olduğu, kopyalayıp yapıştıracağın ayrıntılı komut "
+                "ve sonuç kötü çıkarsa ne yazacağın bu rehberde. Roughness map, depth of field, tracking shot ve ray tracing dahil 10 adım.",
+        'etiketler': ['Claude', 'Blender', '3D'],
+        'tarih': '2026-12-29',
+    },
+    {
         'slug': 'claude-25-ucretsiz-arac',
         'baslik': "25 ücretsiz Claude aracı",
         'ozet': "Video, tasarım, yazı, kod ve iş arama için 25 araç tek listede. "
