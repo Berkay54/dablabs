@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'gemini-ucretsiz-animasyon',
+        'baslik': "Gemini'a animasyon yaptır",
+        'ozet': "Konuyu yaz, Gemini yazılı ve hareketli kısa videoyu yapıp dosyasını versin. Nereye basacağın ekran görüntüleriyle, "
+                "kopyalayıp yapıştıracağın komutlar ve olmazsa ne yapacağın bu rehberde. Video programı ya da kod bilgisi gerekmiyor.",
+        'etiketler': ['Gemini', 'HyperFrames', 'Animasyon'],
+        'tarih': '2026-12-29',
+    },
+    {
         'slug': 'claude-tramvay-10-komut',
         'baslik': "Kutudan tramvaya: Claude'a 10 terim",
         'ozet': "3D bilmeden karlı İstiklal'de kırmızı tramvay sahnesi kur. Her terimin ne demek olduğu, kopyalayıp yapıştıracağın ayrıntılı komut "
