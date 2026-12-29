@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-25-ucretsiz-arac',
+        'baslik': "25 ücretsiz Claude aracı",
+        'ozet': "Video, tasarım, yazı, kod ve iş arama için 25 araç tek listede. "
+                "Her birinin ne yaptığı, Türkçe kurulum rehberi ve GitHub adresi yanında.",
+        'etiketler': ['Claude', 'Araç listesi', 'Ücretsiz'],
+        'tarih': '2026-12-29',
+    },
+    {
         'slug': 'claude-yat-10-komut',
         'baslik': "Kutudan lüks yata: Claude'a 10 terim",
         'ozet': "3D bilmeden Boğaz'da lüks yat sahnesi kur. Her terimin ne demek olduğu, kopyalayıp yapıştıracağın ayrıntılı komut "
