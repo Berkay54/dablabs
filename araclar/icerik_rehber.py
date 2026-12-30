@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-video-133-tarz',
+        'baslik': "Claude'a konuyu yaz, video çizsin",
+        'ozet': "Explainer Video ile Claude'a animasyonlu anlatım videosu yaptır. Kurulum komutu, yapıştırıp kullanacağın ilk video komutu "
+                "ve denemeye değer sekiz tarz bu rehberde. Araç ücretsiz, Claude Code ya da Codex gibi bir program gerekiyor.",
+        'etiketler': ['Claude', 'Explainer Video', 'Animasyon'],
+        'tarih': '2026-12-30',
+    },
+    {
         'slug': 'gemini-ucretsiz-animasyon',
         'baslik': "Gemini'a animasyon yaptır",
         'ozet': "Konuyu yaz, Gemini yazılı ve hareketli kısa videoyu yapıp dosyasını versin. Nereye basacağın ekran görüntüleriyle, "
