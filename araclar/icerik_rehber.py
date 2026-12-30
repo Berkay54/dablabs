@@ -11,6 +11,14 @@ DM/otomasyon linki: https://dablabs.net/rehber/<slug>/  (yayına çıktıktan so
 
 REHBERLER = [
     {
+        'slug': 'claude-284-uzman',
+        'baslik': "Claude'a 284 kişilik uzman ekibi",
+        'ozet': "Agency Agents ile Claude'a hazır uzman ekle: CV, satış, reels kurgusu, tasarım, finans ve dahası. Kurulum adımları, "
+                "kopyalanacak komutlar ve 284 uzmanın Türkçe açıklamalı tam listesi bu rehberde. Araç ücretsiz, Claude Code gerekiyor.",
+        'etiketler': ['Claude', 'Agency Agents', 'Claude Code'],
+        'tarih': '2026-12-30',
+    },
+    {
         'slug': 'claude-video-133-tarz',
         'baslik': "Claude'a konuyu yaz, video çizsin",
         'ozet': "Explainer Video ile Claude'a animasyonlu anlatım videosu yaptır. Kurulum komutu, yapıştırıp kullanacağın ilk video komutu "
